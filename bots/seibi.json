@@ -19,6 +19,40 @@
       "short": "スポットワーカー",
       "knowledge": [
         "seibi.01.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.01.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "交付要領",
+          "files": [
+            "seibi.01.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.01.yoshiki.txt"
+          ]
+        },
+        {
+          "slot": "other",
+          "name": "交付事務マニュアル",
+          "files": [
+            "seibi.01.other.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -27,6 +61,40 @@
       "short": "外国人労働者",
       "knowledge": [
         "seibi.02.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.02.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "交付要領",
+          "files": [
+            "seibi.02.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.02.yoshiki.txt"
+          ]
+        },
+        {
+          "slot": "other",
+          "name": "交付事務マニュアル",
+          "files": [
+            "seibi.02.other.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -35,6 +103,40 @@
       "short": "副業・兼業",
       "knowledge": [
         "seibi.03.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.03.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "交付要領",
+          "files": [
+            "seibi.03.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.03.yoshiki.txt"
+          ]
+        },
+        {
+          "slot": "other",
+          "name": "交付事務マニュアル",
+          "files": [
+            "seibi.03.other.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -43,6 +145,33 @@
       "short": "採用力強化",
       "knowledge": [
         "seibi.04.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youryou",
+          "name": "交付要領",
+          "files": [
+            "seibi.04.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.04.yoshiki.txt"
+          ]
+        },
+        {
+          "slot": "other",
+          "name": "交付事務マニュアル",
+          "files": [
+            "seibi.04.other.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -51,6 +180,40 @@
       "short": "就職チャレンジ",
       "knowledge": [
         "seibi.05.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.05.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "支給要綱",
+          "files": [
+            "seibi.05.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.05.yoshiki.txt"
+          ]
+        },
+        {
+          "slot": "other",
+          "name": "Q&A",
+          "files": [
+            "seibi.05.other.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -59,6 +222,33 @@
       "short": "業務改善・賃上げ(A)",
       "knowledge": [
         "seibi.06.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.06.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "交付要領",
+          "files": [
+            "seibi.06.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.06.yoshiki.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -67,6 +257,33 @@
       "short": "業務改善・賃上げ(B)",
       "knowledge": [
         "seibi.07.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.07.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "支給要綱",
+          "files": [
+            "seibi.07.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.07.yoshiki.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     },
     {
@@ -75,12 +292,47 @@
       "short": "人への投資",
       "knowledge": [
         "seibi.08.txt"
+      ],
+      "docs": [
+        {
+          "slot": "youkou",
+          "name": "チラシ",
+          "files": [
+            "seibi.08.youkou.txt"
+          ]
+        },
+        {
+          "slot": "youryou",
+          "name": "交付要領",
+          "files": [
+            "seibi.08.youryou.txt"
+          ]
+        },
+        {
+          "slot": "yoshiki",
+          "name": "様式",
+          "files": [
+            "seibi.08.yoshiki.txt"
+          ]
+        },
+        {
+          "slot": "other",
+          "name": "交付事務マニュアル・Q&A",
+          "files": [
+            "seibi.08.other.txt"
+          ]
+        }
+      ],
+      "sites": [
+        "",
+        ""
       ]
     }
   ],
   "monthly_limit": 3000,
   "greeting": "福井県労働政策課の「働く環境整備補助金・奨励金」についてお答えします。各助成金の募集要項などの資料をもとにご案内します。\nはじめに、どの助成金についてのご質問かを下から選んでください。",
   "notice": "募集要項などの資料をもとにした自動の案内です。最終的な判断は審査によります。ご質問の内容は、案内をよくするために記録します。お名前・電話番号などの個人情報は入力しないでください。",
+  "notice_new": "募集要項などの資料をもとにした自動の案内です。最終的な判断は審査によります。入力した質問は答えを作るために AI のサービス（Anthropic）へ送られますが、保存はしません。お名前・電話番号などの個人情報は入力しないでください。",
   "fallback": "その内容は、資料の中から見つけられませんでした。お手数ですが、事務局へお問い合わせください。",
   "contact": [
     {
@@ -170,5 +422,13 @@
     }
   ],
   "choose": "先に、どの助成金についてのご質問かを下から選んでください。",
-  "offline": "申し訳ありません。ただいま自動の案内でお答えできません。近い「よくある質問」があれば下に出しますので選んでください。または、下のボタンから事務局へお問い合わせください。"
+  "offline": "申し訳ありません。ただいま自動の案内でお答えできません。近い「よくある質問」があれば下に出しますので選んでください。または、下のボタンから事務局へお問い合わせください。",
+  "docs_common": [
+    {
+      "name": "ホームページ",
+      "files": [
+        "seibi.portal.txt"
+      ]
+    }
+  ]
 }

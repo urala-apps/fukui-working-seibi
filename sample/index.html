@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>問い合わせチャット見本</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#1f2328;--muted:#5f6670;--line:#e3e6ea;--main:#17766b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--surface:#1c1f24;--ink:#e8eaed;--muted:#a3a9b1;--line:#30353c;--main:#6fc7b8}}
+:root[data-theme="dark"]{--bg:#15171a;--surface:#1c1f24;--ink:#e8eaed;--muted:#a3a9b1;--line:#30353c;--main:#6fc7b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:32px 16px 120px}
+h1{font-size:1.5rem;margin:0 0 6px}
+h2{font-size:1.05rem;margin:28px 0 8px}
+.lead{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+pre{margin:0;white-space:pre-wrap;word-break:break-all;font-size:.85rem;background:var(--bg);border-radius:10px;padding:12px}
+ol{padding-left:1.3em;margin:6px 0}
+.arrow{color:var(--main);font-weight:700}
+.warn{background:#fff7e0;color:#6b4e00;border:1.5px solid #f0c24b;border-radius:10px;padding:8px 12px;font-size:.9rem}
+@media (max-width:480px){main{padding-bottom:110px}}
+</style>
+</head>
+<body>
+<main>
+<p class="warn">確認用の見本です。まだ公開していません。今のホームページの小窓は変えていません。</p>
+<h1>お問い合わせチャットの見本（働く環境整備補助金・奨励金・新しい版）</h1>
+<p class="lead">画面の右端にある「AIに質問する」を押してください（スマホでは右下の丸いボタン）。8つの補助金・奨励金について、募集要項・交付要領・様式などの資料と、よくある質問をもとに答えます。</p>
+
+<h2>今の版から変わるところ</h2>
+<div class="card">
+<ol>
+<li>質問の内容を保存しません（数えるのは回数だけ）</li>
+<li>月の上限を超えたときや AI につながらないときは、そのことを画面に出して、よくある質問から答える形に切り替わります</li>
+<li>資料（募集要項・交付要領・様式・その他の公式資料・公式サイト）と Q&amp;A を、管理者ページから入れ替えられます</li>
+</ol>
+</div>
+
+<h2>試してほしい質問</h2>
+<div class="card">
+<ol>
+<li>はじめに補助金・奨励金を選ぶ（例：スポットワーカー活用支援事業補助金）</li>
+<li>申請の締切はいつ？</li>
+<li>どんな書類が必要？</li>
+<li>資料に書いていないこと（例：来年度もある？） <span class="arrow">→ 推測せず事務局へ</span></li>
+<li>「選び直す」で、別の補助金・奨励金へ</li>
+</ol>
+</div>
+</main>
+<script src="../w2.js" data-id="seibi" data-api="https://cudnabiphusjfoieivsq.supabase.co/functions/v1/working-chat2" async></script>
+</body>
+</html>

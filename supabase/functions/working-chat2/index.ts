@@ -1,5 +1,5 @@
-// 働く環境整備補助金・奨励金のお問い合わせチャット（新しい版の見本。Supabase Edge Function: working-chat2）
-//   今の本番（working-chat）はそのまま。見本のページ（sample/）だけがこの関数を使う。代表の OK が出たら本番を切り替える
+// 働く環境整備補助金・奨励金のお問い合わせチャット（Supabase Edge Function: working-chat2。2026-12-10 から本番）
+//   前の版（working-chat。質問を記録していた）は使っていない。戻すときは bots/seibi.json の api を working-chat にする
 //   8つの助成金。利用者が小窓で最初に選んだ助成金（topic）の資料と、ホームページの概要だけで答える
 //   POST { bot, topic, messages: [{ role, content }] } → { answer, src, choices, handoff }
 //   GET  ?bot=<id>&faq=1 → { faq }（小窓が AI につながらないときの答えに使う。公開の印がある Q&A だけ）

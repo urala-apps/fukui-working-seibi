@@ -8,7 +8,7 @@
     "https://www.fukui-working-seibi.jp",
     "https://urala-apps.github.io"
   ],
-  "api": "https://cudnabiphusjfoieivsq.supabase.co/functions/v1/working-chat",
+  "api": "https://cudnabiphusjfoieivsq.supabase.co/functions/v1/working-chat2",
   "knowledge": [
     "seibi.portal.txt"
   ],
@@ -331,8 +331,7 @@
   ],
   "monthly_limit": 3000,
   "greeting": "福井県労働政策課の「働く環境整備補助金・奨励金」についてお答えします。各助成金の募集要項などの資料をもとにご案内します。\nはじめに、どの助成金についてのご質問かを下から選んでください。",
-  "notice": "募集要項などの資料をもとにした自動の案内です。最終的な判断は審査によります。ご質問の内容は、案内をよくするために記録します。お名前・電話番号などの個人情報は入力しないでください。",
-  "notice_new": "募集要項などの資料をもとにした自動の案内です。最終的な判断は審査によります。入力した質問は答えを作るために AI のサービス（Anthropic）へ送られますが、保存はしません。お名前・電話番号などの個人情報は入力しないでください。",
+  "notice": "募集要項などの資料をもとにした自動の案内です。最終的な判断は審査によります。入力した質問は答えを作るために AI のサービス（Anthropic）へ送られますが、保存はしません。お名前・電話番号などの個人情報は入力しないでください。",
   "fallback": "その内容は、資料の中から見つけられませんでした。お手数ですが、事務局へお問い合わせください。",
   "contact": [
     {

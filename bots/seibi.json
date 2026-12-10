@@ -2,6 +2,7 @@
   "id": "seibi",
   "name": "福井県労働政策課 働く環境整備補助金・奨励金",
   "title": "補助金・奨励金のご質問",
+  "title_admin": "働く環境整備補助金・奨励金",
   "color": "#17766b",
   "allowed_origins": [
     "https://fukui-working-seibi.jp",

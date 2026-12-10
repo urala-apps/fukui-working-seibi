@@ -8,7 +8,7 @@
 //       <助成金の番号>.youkou / youryou / yoshiki / other … 募集要項（チラシ）・交付要領・様式・その他の公式資料（本文）
 //       <助成金の番号>.site1 / site2 … 公式サイト①②（URL。関数がページを読みに行き、1時間おぼえておく）
 //       qa … Q&A（[{q, a, src, k, t, pub}]。t は助成金の番号、pub が false のものは AI の答えにだけ使う）
-//   - 前の作りの公開しない参考メモ（working_chat_notes 表）は、Q&A に移すまでそのまま渡す。出どころは言わせない
+//   - 前の作りの公開しない参考メモ（working_chat_notes 表）は、非公開の Q&A がまだないときだけ渡す（2026-12-10 に Q&A へ移した）
 //   - 呼び出し元は設定の allowed_origins に書いたドメインだけ
 //   - 月の上限は working_chat_usage 表で数える（working_chat_count。本番と同じ回数に数える）
 //   - 質問と答えは保存しない（ログにも中身は出さない。使ったトークン数だけ）
@@ -80,7 +80,9 @@ async function load(id: string): Promise<Loaded | null> {
   for (const row of rows ?? []) if (!latest[row.kind]) latest[row.kind] = { body: row.body ?? "", faq: Array.isArray(row.faq) ? row.faq : [] };
 
   // 前の作りの公開しない参考メモ（working_chat_notes 表。bot が「<id>」の行は共通、「<id>.<番号>」はその助成金だけ）
-  const { data: nrows } = await db.from("working_chat_notes").select("bot, body").or(`bot.eq.${id},bot.like.${id}.*`);
+  // 非公開の Q&A に移したら渡さない（2026-12-10 に移した）
+  const moved = (latest.qa?.faq ?? []).some((f) => f.pub === false);
+  const { data: nrows } = moved ? { data: [] } : await db.from("working_chat_notes").select("bot, body").or(`bot.eq.${id},bot.like.${id}.*`);
   const notes = new Map<string, string>((nrows ?? []).map((x) => [x.bot, x.body]));
   // どの助成金でも渡す、ホームページの概要
   const common: string[] = [];
